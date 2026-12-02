@@ -1,0 +1,8 @@
+{
+  "name": "Remix Consulta CEP Territorial — IND Gov.br",
+  "description": "Aplicativo para consulta de CEP e dados territoriais oficiais integrado à API CEP Conecta gov.br e às bases do IBGE da Infraestrutura Nacional de Dados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
