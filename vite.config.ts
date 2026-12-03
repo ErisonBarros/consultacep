@@ -4,8 +4,10 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig(({mode}) => {
   return {
+    // GitHub Pages publica em /<repo>/; caminhos relativos funcionam em qualquer subpasta.
+    base: mode === 'pages' ? './' : '/',
     plugins: [
       react(),
       tailwindcss(),
